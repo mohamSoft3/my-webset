@@ -1,0 +1,442 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+html{
+    scroll-behavior: smooth;
+}
+body {
+    font-family:"Quickand",sans-serif;
+    
+}
+/*تنسيق رأس الصفحة*/
+ul {
+    /*يخفي النقاط التي امام النص*/
+    list-style: none;
+}
+a {
+    /*اخفاء البوردر من اسفل الروابط*/
+    text-decoration: none;
+}
+ .container {
+    /*العرض تبع الكونتينر*/
+    max-width: 1100px;
+    /*يجعل المحتوى في النص*/
+    margin: auto;
+ }
+/*تنسيق اسم السوق بلون اخر*/
+.primary-text {
+    color: #f20c0c;
+}
+/*تنسيق سيتطبق على جميع البوتونات*/
+.btn {
+    /*خاصية العرض انلاين بلوك*/
+    display: inline-block;
+    /*الفراغ 15 من فوق وتحت و30 من الجوانب*/
+    padding: 15px 30px;
+    /*الاطار بدون*/
+    border: none;
+    /*يعمل تنسيق لحواف البوتون*/
+    border-radius: 15px;
+
+}
+
+.btn-secondry {
+    color: #f5eeee;
+    background: #100f0f;
+    /*يفصل البوتون عن البارقراف*/
+    margin-top: 2rem;
+   
+}
+
+.btn-secondry:hover
+{
+    /*امر بعط الضغط على البوتون يتحول لون الخلفية الى البرتقالي*/
+    background: #e4b95b;
+}
+
+/*header start*/
+header {
+    /*ارتفاع الرأس*/
+    height: 100vh;
+    /*وتوسيطها وعدم تكرارها تغيير خلفية الهيدر الى صورة*/
+    background: url("css/1763968073363.jpg") center center/cover no-repeat;
+
+   position: relative;
+    /* أنماط لجعل الصفحة متجاوبة مع الشاشات الصغيرة */
+  @media (max-width: 768px) {
+    #navbar {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    nav ul {
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+    }
+
+    nav ul li {
+      width: 100%; /* يجعل كل رابط يشغل العرض الكامل */
+    }
+
+    .offers-items {
+      grid-template-columns: 1fr; /* عمود واحد على الشاشات الصغيرة */
+    }
+  }
+    
+}
+
+#navbar {
+    /*عرض المحتويات اعلى الصفحة*/
+    display: flex;
+    /*نقل المحتويات الى الجانب الايمن*/
+    justify-content: space-between;
+    /*يجعل النصوص في الوسط*/
+    align-items:center;
+   
+}
+
+#navbar ul {
+    /*طريقة عرض المحتويات في خط واحد*/
+    display: flex;
+    /*اضافة فراغ من اليمين بمقدار مائة بكسل*/
+    margin-right: 100px;
+}
+#navbar ul li a {
+    /*فاصل بين المحتويات بمقدار 15 بكسل من فوق وتحت وعشرين بكسل من الجوانب*/
+padding: 15px 20px;
+/*تغيير لون الروابط*/
+color: rgb(13, 13, 13);
+/*حجم الخط*/
+font-weight: 600;
+}
+
+
+#navbar ul li a:hover {
+    /*امر بعد الضغط على الرابط يعمل تحتة خط*/
+    border-bottom: 2px solid#090909;
+}
+header .content {
+    display: flex;
+    /*امر يجعل المحتوى متدرج*/
+   flex-direction: column;
+   /*امر يجعل المحتوى  ممركز في وسط الصفحة*/
+    justify-content: center;
+    /*امر توسيط العناصر*/
+   align-items: center;
+    /*ناخذ سبعين بالمية من الارتفاع حق رأس الصفحة*/
+    height: 75vh;
+}
+header .content h1 {
+font-size: 40px;
+
+}
+/*نفصل مابين العنوان الاول والثاني*/
+header .content h3{
+    margin: 20px 0 40px;
+    color: #0c0c0c;
+
+}
+/*header End*/
+/* من نحن*/
+#about {
+
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url("css/1763968073363.jpg") center center/cover no-repeat;
+}
+/*توسيط المحتوى وعمل فراغ*/
+#about.title{
+    text-align: center;
+    margin: 4rem;
+
+}
+#about h2
+ {
+    font-size: 40px;
+    text-align: center;
+    color: #420bb0;
+    /*مسافة بين  اتش تو والبارقراف الذي بعدة*/
+    margin-bottom: 20px;
+}
+/*تنسيق ل اتش ثري الذي داخل التايتل*/
+#about.title h3 {
+font-size: 14px;
+text-align: right;
+color: #9a9a9a;
+font-weight: 600;
+}
+
+#about .about-content {
+    display: flex;
+    /*نمن اجل جعل المحتوى في اقصى اليسار والصورة في اقصى اليمي*/
+   justify-content: space-between;
+text-align: right;
+}
+#about .about-content img {
+width: 450px;
+
+
+}
+#about .about-content p{
+color: #0b0b0b;
+/*نفصل بين البارقراف والصورة*/
+margin-right: 7rem;
+font-weight: 500;
+/*من اجل نعمل مسافة مابين كل سطر في البارقراف*/
+line-height: 1.6;
+
+}
+/*نهاية من نحن*/
+/*start offers*/
+#offers
+ {
+    /*ارتفاع هذا السيكشن*/
+    height: 80;
+    /*طريقة عرض بيانات السيكشن*/
+    display: flex;
+/*توسيط المحتوى*/
+    justify-content: center;
+    /*خلفية السيكشن*/
+background-color: #1c6B78;
+/*توسيط النص*/
+text-align: center;
+/*تغيير لون النص*/
+color: aliceblue;
+}
+
+/*تنسيق العنوان داخل السيكشن*/
+#offers h2
+{
+    /*حجم الخط*/
+    font-size: 40px;
+    /*فرغ سفلي بمقدار عشرين بكسل*/
+margin-bottom: 20px;
+/*تغيير لون النص*/
+color: #fdfcf9;
+/*توسيط النص*/
+text-align: center;
+}
+/*التسيق لللفقرات*/
+#offers.title p {
+
+    color: #f4f4f4;
+    font-weight: 500;
+}
+/*تنسيق عناصر هذا السيكشن*/
+#offers .offers-items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #f4f4f4;
+
+}
+/*تنسيق الصور*/
+#offers .offers-items img {
+    /*هامش من اليسار*/
+    padding-left: 4.6px ;
+    /*هامش من اليمين*/
+    padding-right: 4.6px;
+    /*عرض الصورة*/
+    width: 170px;
+    /*ارتفاع الصورة*/
+    height: 200px;
+    /*خاصية العرض*/
+    display: flex;
+
+
+
+}
+/*تنسيق العنوان تبع العناصر */
+#offers .offers-items h3{
+font-size: 25px;
+margin: 15px 0;
+}
+/*تنسيق الفقرات حق العناصر*/
+#offers .offers-items p{
+font-size: 14px;
+padding: 0 20px;
+font-weight: 300;
+margin-bottom: 15px;
+}
+/*تنسيق عملة الدولار التي هي داخل span*/
+#offers .offers-items span{
+font-size: 18px;
+font-weight: 600;
+/*من اجل وضع فراغ بين الجزء الملغي والقيمه*/
+margin-left: 5px;
+}
+/*End offers*/
+
+/*start gelleryS*/
+/*تنسيق للصورة*/
+#gellery .img-gellery img{
+width: 200px;
+height: 200px;
+/*الاطار من جميع الجهات*/
+border-radius: 15px;
+/*لفصل كل صورة عن الصور الاخرى*/
+margin: 20px;
+/*تقليل لون الصورة اوتعتيم الصورة قليلا*/
+opacity: 0.8;
+}
+/*تنسيق للسيكشن حق الخدمات*/
+#gellery{
+    background:black;
+     /*ومن تحت سته رم هامش ثمانية رم من فوق  ومن الجوانب صفر*/
+    padding: 8rem 0 6rem;
+}
+/*تنسيق للعنوان*/
+#gellery h2{
+color: #f4f4f4;
+font-size: 40px;
+margin-bottom: 20px;
+text-align: center;
+}
+/*تنسيق الصور*/
+#gellery .img-gellery{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*اول مايصغر حجم الصورة عن 200بكسل تنزل تحت*/
+   flex-wrap: wrap;
+}
+/*بعد ضغط الصورة بمؤشر الماوس تتغير الشفافيه مابين ثمانية دوت صفر الى واحد ت*/
+#gellery .img-gellery img:hover{
+opacity: 1;
+
+}
+/*ENd gellery*/
+/*بداية اتصل بنا*/
+#contact {
+    /*هامش خمسة رم من فوق وتحت صفر من الجوانب*/
+    padding: 5rem 0;
+    background: #f4f4f4;
+
+}
+/*من اجل تقريب المحتوى*/
+#contact .container{
+    max-width: 900px;
+}
+/*من اجل تنسيق الفورم يبقى على اليمين والموقع عل اليسار*/
+#contact .contact-content{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}/*ياخذ عرض خمسين بالمية*/
+#contact .contact-content .contact-info{
+width: 50%;
+
+}
+/*تنسيق لكل دف داخل السيكشن*/
+#contact .contact-content .contact-info div{
+    /*فراغ بمقدار ثلاثين بكسل من فوق وتحت وصفر من الجوانب*/
+margin: 30px 0;
+
+line-height: 1.7;
+}
+/*تنسيق العناوين*/
+#contact .contact-content .contact-info h3{
+font-size: 28px;
+color: #383838;
+margin-bottom: 10px;
+
+}
+/*تنسيق الفقرات*/
+#contact .contact-content .contact-info p{
+color: #949494;
+
+}
+/*تنسيق الصور التي امام الفقرات*/
+#contact .contact-content .contact-info img{
+color: #e4b95b;
+/*اضافة فراغ بين كل صورة وفقره فراغ قليل جدا*/
+margin-right: 5px;
+
+}
+/*تنسيق الروابط*/
+#contact .contact-content .contact-info a img{
+    /*لون الصور*/
+color: hsl(0, 26%, 95%);
+background-color: #383838;
+/*هامش بين كل عنوان*/
+padding: 15px;
+/*اطار يجعلها دائرية*/
+border-radius: 50px;
+font-size: 20px;
+}
+/*بعد الضغط على الصور تتحول خلفيتها الى اللون الصفر*/
+#contact .contact-content .contact-info a img:hover{
+background: #e4b95b;
+color: #383838;
+}
+/*تنسيق الفورم*/
+form{
+
+    width: 50px;
+    display: flex;
+   flex-direction: column;
+   align-items: center;
+
+}
+
+form input,
+textarea
+{
+    outline: none;
+    /*خاصية العرض بلوك وليس فس خط واحد*/
+    display: block;
+   padding: 20px ;
+   margin:  10px;
+
+border: 0;
+border-radius: 8px;
+background-color:rgba(255, 255, 255, alph0.5a) ;
+width: 350px;
+}
+#contact .btn{
+    padding: 15px;
+    background: #383838;
+    width: 200px;
+    color: #fff;
+    cursor: pointer;
+}
+#contact .btn:hover {
+    background-color:#e4b95b;
+}
+/*نهاية الصفحة*/
+#footer {
+    background: #166c78;
+    text-align: center;
+    color: white;
+    padding: 50px 0;
+    font-size: 14px;
+}
+#footer a{
+    color: #fff;
+
+}
+header img {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+
+
+
+
+
+
+
+
+
+
+
